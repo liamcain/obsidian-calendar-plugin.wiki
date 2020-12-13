@@ -11,4 +11,4 @@ For all basic questions and operations, be sure to check the [README](https://gi
 | [[ No dots \| CSS Snippet - Hide Dots ]] | Hides the word count dots AND the task dots. A no-nonsense calendar |
 |Habit Tracker| Highlight the days you've keep your writing streak alive |
 | Show weekends | Adds a background color for weekends, useful for work calendars! |
-| [[Turn off "Year" Color\| CSS Snippet - No Year Color ]] | |
+| [[Turn off "Year" Color\| CSS Snippet - No Year Color ]] | If the year is too bright for your liking |
