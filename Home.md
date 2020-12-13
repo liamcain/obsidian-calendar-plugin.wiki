@@ -1,6 +1,6 @@
 # Tips & Tricks
 
-For all basic questions and operations, be sure to check the README file. This wiki is for highlighting some more advanced usages of the plugin as well as sharing some snippets that users have found helpful.
+For all basic questions and operations, be sure to check the [README](https://github.com/liamcain/obsidian-calendar-plugin/blob/master/README.md) file. This wiki is for highlighting some more advanced usages of the plugin as well as sharing some snippets that users have found helpful.
 
 ⚠️ Work in progress
 
