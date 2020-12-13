@@ -1,0 +1,11 @@
+For all basic questions and operations, be sure to check the README file. This wiki is for highlighting some more advanced usages of the plugin as well as sharing some snippets that users have found helpful.
+
+⚠️ Work in progress
+
+## CSS Recipes 🥣
+| **Snippet** | **Description** |
+|:--|:--|
+| Mini Calendar|A more compact calendar, useful if you want to keep the sidebar open on a small laptop display!|
+| No dots | Hides the word count dots AND the task dots. A no-nonsense calendar |
+|Habit Tracker| Highlight the days you've keep your writing streak alive |
+| Show weekends | Adds a background color for weekends, useful for work calendars! |
