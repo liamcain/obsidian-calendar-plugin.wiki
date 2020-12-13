@@ -7,7 +7,6 @@
 }
 
 #calendar-container th {
-  font-size: 0.7em;
   padding: 2px;
 }
 
