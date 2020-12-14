@@ -12,4 +12,4 @@ For all basic questions and operations, be sure to check the [README](https://gi
 | [[Turn off "Year" Color\| CSS Snippet - No Year Color ]] | If the year is too bright for your liking |
 
 ### Contribute
-If you have a cool snippet, feel free to create a Github discussion to show it off and I'll add it to the wiki!
+If you have a cool snippet, feel free to create a [Github Discussion](https://github.com/liamcain/obsidian-calendar-plugin/discussions) to show it off and I'll add it to the wiki!
