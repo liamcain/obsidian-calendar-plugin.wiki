@@ -16,7 +16,14 @@ For all basic questions and operations, be sure to check the [README](https://gi
 As of v1.4.5, the calendar applies `[data-tags]` to the days in the calendar. So if you use tags in your note [frontmatter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter), you can target those days in the calendar with CSS.
 
 ### Why do I want that?
-Now you can truly make the calendar your own. You can easily highlight days tagged with #important, #OOO (out of office), or #holiday. If you have other ideas for how to take advantage of this feature, post how you use it in Github Discussions. I'd love to showcase it!
+Now you can truly make the calendar your own. You can easily highlight days tagged with `#important`, `#OOO` (out of office), or #holiday. If you have other ideas for how to take advantage of this feature, post how you use it in Github Discussions. I'd love to showcase it!
+
+### #Tag Recipes 🥣
+| **Snippet** | **Description** |
+|:--|:--|
+| [[ Flag a day ]] | A generic way call out a particular day for later. Maybe it's a deadline, or it's a [HOLD] for a potential vacation |
+| [[ Important day ]] | Add a star onto a day you don't want to forget. Maybe it's an anniversary. Or the end of a milestone. |
+| [[ Mark the day with an emoji ]] | Sometimes an emoji is worth a thousand lines of CSS! |
 
 ### Contribute
 If you have a cool snippet, feel free to create a [Github Discussion](https://github.com/liamcain/obsidian-calendar-plugin/discussions) to show it off and I'll add it to the wiki!
