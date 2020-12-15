@@ -7,7 +7,7 @@ For all basic questions and operations, be sure to check the [README](https://gi
 |:--|:--|
 | [[ Mini Calendar \| CSS Snippet - Mini Calendar ]] |A more compact calendar, useful if you want to keep the sidebar open on a small laptop display!|
 | [[ No dots \| CSS Snippet - Hide Dots ]] | Hides the word count dots AND the task dots. A no-nonsense calendar |
-|Habit Tracker\| CSS Snippet - Habit Tracker]] | Highlight the days you've kept your writing streak alive |
+| [[Habit Tracker \| CSS Snippet - Habit Tracker]] | Highlight the days you've kept your writing streak alive |
 | [[Show weekends \| CSS Snippet - Show weekends ]] | Adds a background color for weekends, useful for work calendars! |
 | [[Turn off "Year" Color\| CSS Snippet - No Year Color ]] | If the year is too bright for your liking |
 
